@@ -57,7 +57,7 @@ const MyNavbar = () => {
             style={{
               fontStyle: "italic",
               fontWeight: "bold",
-              color: "#38b6ff",
+              color: "#0054a6",
               fontFamily: "Times New Roman, Times, serif",
               marginBottom: "0",
               display: "inline-flex",
@@ -68,11 +68,11 @@ const MyNavbar = () => {
             <img
               src={logo}
               alt="Logo"
-              width="60"
-              height="20"
+              width="200"
+              height="180"
               className="img-fluid"
             />
-            Apple <span style={{ color: "#FFCC00" }}>Careers</span>
+            {/* Apple <span style={{ color: "#FFCC00" }}>Careers</span> */}
           </h4>
 
 
@@ -96,12 +96,13 @@ const MyNavbar = () => {
                 style={{
                   fontStyle: "italic",
                   fontWeight: "bold",
-                  color: "#FFCC00",
+                  color: "#f5821f",
                   fontFamily: "Times New Roman, Times, serif",
                   fontSize:"30px"
                 }}
               >
-                Apple <span style={{ color: "#38b6ff" }}>Careers</span>
+                Garuda <span style={{ color: "#0054a6" }}>Careers <br /> 
+                <center>World</center> </span>
               </h5>
             </Offcanvas.Title>
           </Offcanvas.Header>
@@ -117,7 +118,7 @@ const MyNavbar = () => {
                     }`}
                   style={{
                     color:
-                      location.pathname === link.path ? "#FFCC00" : "#38b6ff",
+                      location.pathname === link.path ? "#f5821f" : "#0054a6",
                     transition: "color 0.3s ease",
                     fontFamily: "Times New Roman, Times, serif",
                     fontStyle: "italic",

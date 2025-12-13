@@ -124,8 +124,8 @@ const Home = () => {
               >
                 {slides[currentIndex].title.split(" ").slice(0, -1).join(" ")}{" "}
                 <motion.span
-                  style={{ color: "#cd800cff" }}
-                  className="text-warning"
+                  style={{ color: "#f5821f" }}
+                  className="#f5821f"
                   initial={{ opacity: 0, x: 20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: 0.3, duration: 0.6 }}
@@ -134,9 +134,13 @@ const Home = () => {
                 </motion.span>
               </motion.h1>
 
-              <h5 className="mt-3 text-warning fw-semibold">
+              <h5
+                className="mt-3 fw-semibold"
+                style={{ color: "#f5821f" }}
+              >
                 {slides[currentIndex].subtitle}
               </h5>
+
 
               <p
                 className="fst-italic mt-3 mx-auto"
@@ -148,22 +152,22 @@ const Home = () => {
               {/* Navigation Buttons */}
               <div className="mt-4 d-flex justify-content-center gap-3 flex-wrap">
                 <Button
-                  variant="warning"
-                  className="rounded-circle border-0"
-                  style={{ width: "45px", height: "45px" }}
+                  className="rounded-circle border-0 d-flex align-items-center justify-content-center"
+                  style={{ width: "45px", height: "45px", backgroundColor: "#f5821f" }}
                   onClick={handlePrev}
                 >
                   <FaArrowLeft className="text-light" />
                 </Button>
+
                 <Button
-                  variant="warning"
-                  className="rounded-circle border-0"
-                  style={{ width: "45px", height: "45px" }}
+                  className="rounded-circle border-0 d-flex align-items-center justify-content-center"
+                  style={{ width: "45px", height: "45px", backgroundColor: "#f5821f" }}
                   onClick={handleNext}
                 >
                   <FaArrowRight className="text-light" />
                 </Button>
               </div>
+
             </Col>
           </Row>
         </Container>
@@ -209,7 +213,7 @@ const Home = () => {
             <h2
               className="fw-bold mb-4"
               style={{
-                color: "#FFCC00",
+                color: "#f5821f",
                 fontFamily: "Times New Roman",
                 fontStyle: "italic",
               }}
@@ -270,12 +274,12 @@ const Home = () => {
           <Col xs={12} md={6}>
             <motion.h2
               className="fw-bold mb-3"
-              style={{ fontStyle: "italic", color: "#FFCC00" }}
+              style={{ fontStyle: "italic", color: "#f5821f" }}
               initial={{ opacity: 0, y: 50 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, ease: "easeOut" }}
             >
-            Select Your Next Opportunity by Continent
+              Select Your Next Opportunity by Continent
             </motion.h2>
             <p
               style={{

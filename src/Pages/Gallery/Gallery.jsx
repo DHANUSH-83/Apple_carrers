@@ -24,7 +24,7 @@ const Gallery = () => {
         {/* Header */}
         <motion.h2
           className="text-center mb-4 fw-bold"
-          style={{ color: "#FFCC00", fontStyle: "italic", fontFamily: "Times New Roman", marginTop: "80px", fontSize: "40px" }}
+          style={{ color: "#f5821f", fontStyle: "italic", fontFamily: "Times New Roman", marginTop: "80px", fontSize: "40px" }}
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
@@ -42,8 +42,8 @@ const Gallery = () => {
                 onClick={() => setSelectedCategory(cat)}
                 className="mx-2 mb-2 fs-5"
                 style={{
-                  backgroundColor: isSelected ? "#FFCC00" : "transparent",
-                  color: isSelected ? "#38b6ff" : "#38b6ff",
+                  backgroundColor: isSelected ? "#0054a6" : "transparent",
+                  color: isSelected ? "#f5821f" : "#f5821f",
                   border: "1px solid gray",fontFamily:'Times'
                 }}
               >

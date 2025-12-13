@@ -202,7 +202,7 @@ const MainServicesPage = () => {
                           </div>
 
                           <div>
-                            <h3 className="mb-0 fw-bold text-warning">{service.title}</h3>
+                            <h3 className="mb-0 fw-bold" style={{color:'#0054a6'}}>{service.title}</h3>
                             <small className="text-muted">
                               {service.subtitle}
                             </small>

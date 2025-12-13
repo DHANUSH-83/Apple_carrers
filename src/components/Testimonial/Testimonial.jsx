@@ -13,7 +13,7 @@ const Testimonial = () => {
           className="fw-bold mb-3"
           style={{
             fontStyle: "italic",
-            color: "#FFCC00",
+            color: "#f5821f",
             textShadow: "1px 1px 2px rgba(0,0,0,0.2)",
             fontFamily: "Times New Roman, serif",
           }}
@@ -87,8 +87,8 @@ const Testimonial = () => {
                         {testimonial.location} — ⭐ {testimonial.rating}
                       </small>
                       <small
-                        className="text-primary"
-                        style={{ fontStyle: "italic" }}
+                        // className="text-primary"
+                        style={{ fontStyle: "italic",color:"#0054a6" }}
                       >
                         {testimonial.job}
                       </small>

@@ -98,7 +98,7 @@ const Services = () => {
             className="display-4 fw-bold mb-3"
             style={{
               fontSize: "70px",
-              color: "#FFCC00",
+              color: "#f5821f",
               fontStyle: "italic",
               fontFamily: "Times",
             }}

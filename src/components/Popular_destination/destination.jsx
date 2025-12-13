@@ -23,7 +23,7 @@ const Destination = () => {
         transition={{ duration: 0.8, ease: "easeOut" }}
         viewport={{ once: false, amount: 0.3 }}
         style={{
-          color: "#FFCC00",
+          color: "#f5821f",
           fontFamily: "Times New Roman, serif",
           fontStyle: "italic",
         }}

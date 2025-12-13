@@ -22,7 +22,7 @@ const Footer = () => {
       style={{
         width: "100%",
         minHeight: "70vh",
-        backgroundImage: `linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url(${Footerimg})`,
+        backgroundImage: `linear-gradient(rgba(40, 39, 39, 0.75), rgba(40, 39, 39, 0.75)), url(${Footerimg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         backgroundRepeat: "no-repeat",
@@ -45,7 +45,7 @@ const Footer = () => {
             style={{
               fontFamily: "Times New Roman, serif",
               fontStyle: "italic",
-              color: "#38b6ff",
+              color: "#0054a6",
               textShadow: "2px 2px 6px rgba(0,0,0,0.6)",
             }}
             animate={{ y: [0, -5, 0] }}
@@ -84,7 +84,7 @@ const Footer = () => {
           <Col xs={12} md={3} className="mb-4 text-center">
             <motion.h5
               className="fw-bold text-uppercase"
-              style={{ color: "#38b6ff" }}
+              style={{ color: "#0054a6" }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -113,7 +113,7 @@ const Footer = () => {
           <Col xs={12} md={2} className="mb-4 text-center">
             <motion.h5
               className="fw-bold text-uppercase"
-              style={{ color: "#38b6ff" }}
+              style={{ color: "#0054a6" }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -148,7 +148,7 @@ const Footer = () => {
           <Col xs={12} md={3} className="mb-4 text-center">
             <motion.h5
               className="fw-bold text-uppercase"
-              style={{ color: "#38b6ff" }}
+              style={{ color: "#0054a6" }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}
@@ -187,7 +187,7 @@ const Footer = () => {
               transition={{ duration: 0.7 }}
             >
               <FaEnvelope className="me-2" />
-              applecareers@gmail.com
+              garudacareers@gmail.com
             </motion.p>
           </Col>
 
@@ -195,7 +195,7 @@ const Footer = () => {
           <Col xs={12} md={3} className="mb-4 text-center">
             <motion.h5
               className="fw-bold text-uppercase"
-              style={{ color: "#38b6ff" }}
+              style={{ color: "#0054a6" }}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8 }}

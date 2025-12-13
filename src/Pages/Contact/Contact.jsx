@@ -50,7 +50,7 @@ const Contact = () => {
         className="text-center fw-bold"
         style={{
           fontSize: "48px",
-          color: "#FFCC00",
+          color: "#f5821f",
           marginTop: "95px",
           fontStyle: "italic",
           fontFamily: "Times New Roman, serif",
@@ -86,7 +86,7 @@ const Contact = () => {
       <Container className="my-5">
         <h2
           className="text-center mb-4 fw-bold"
-          style={{ fontFamily: "Times New Roman, serif" }}
+          style={{ fontFamily: "Times New Roman, serif",color: "#0054a6" }}
         >
           Get In Touch
         </h2>
@@ -179,12 +179,12 @@ const Contact = () => {
           >
             <Button
               type="submit"
-              variant="warning"
-              className="px-4 py-2 fw-bold text-dark"
-              style={{ backgroundColor: "#FFCC00", border: "none" }}
+              className="px-4 py-2 fw-bold text-white"
+              style={{ backgroundColor: "#0054a6", border: "none" }}
             >
               Submit Form
             </Button>
+
           </motion.div>
 
           <motion.div

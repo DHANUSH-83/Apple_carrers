@@ -14,7 +14,7 @@ const ExploreSection = () => {
         style={{
           fontStyle: "italic",
           fontFamily: "Times New Roman",
-          color: "#FFC300",
+          color: "#f5821f",
         }}
       >
        Build Your Career With Us…
@@ -83,7 +83,7 @@ const ExploreSection = () => {
             color: "white",
             fontFamily: "Times New Roman, serif",
             borderRadius: "30px",
-            // backgroundColor: "#38b6ff",
+            // backgroundColor: "red",
             border: "none",
             cursor: "pointer",
           }}
