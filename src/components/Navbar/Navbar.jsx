@@ -98,7 +98,7 @@ const MyNavbar = () => {
                   fontWeight: "bold",
                   color: "#f5821f",
                   fontFamily: "Times New Roman, Times, serif",
-                  fontSize:"25px"
+                  fontSize:"20px"
                 }}
               >
                 Garuda <span style={{ color: "#0054a6" }}>Careers <br /> 
