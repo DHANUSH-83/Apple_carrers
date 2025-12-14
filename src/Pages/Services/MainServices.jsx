@@ -8,6 +8,7 @@ import {
   MapPin,
   Globe,
   Check,
+  Wrench
 } from "lucide-react";
 import { motion } from "framer-motion";
 import Navbar from "../../components/Navbar/Navbar.jsx";
@@ -17,6 +18,7 @@ import ser2 from "../../assets/services/2.jpg";
 import ser3 from "../../assets/services/3.jpg";
 import ser4 from "../../assets/services/4.jpg";
 import ser5 from "../../assets/services/5.jpg";
+import ser6 from "../../assets/services/6.jpg";
 
 
 const WHATSAPP_NUMBER = "9629175331";
@@ -103,6 +105,24 @@ const servicesData = [
     image: ser5,
     whatsappMsg: "Hi! I want info about Skilled & Unskilled Labor Jobs.",
   },
+  {
+  key: "domestic_technical_services",
+  icon: Wrench,
+  title: "Domestic Technical Works",
+  subtitle: "Electricians, mechanics & maintenance staff",
+  description:
+    "Certified and experienced electricians, mechanics, plumbers, and maintenance technicians for residential and commercial domestic works.",
+  features: [
+    "Electricians & wiring technicians",
+    "Mechanics & equipment repair staff",
+    "Plumbers & sanitary workers",
+    "AC, HVAC & maintenance technicians",
+  ],
+  image: ser6, // update image name if needed
+  whatsappMsg: "Hi! I want info about Domestic Technical Worker jobs.",
+},
+
+
 ];
 
 

@@ -213,7 +213,7 @@ const Footer = () => {
               </motion.a>
 
               <motion.a
-                href="https://www.instagram.com/apple_careers"
+                href="https://www.instagram.com/garuda_careers_world?igsh=MXBndTg4NDZqcTh1cg=="
                 target="_blank"
                 className="text-light fs-4"
                 whileHover={{ scale: 1.3, color: "#38b6ff" }}
@@ -222,7 +222,7 @@ const Footer = () => {
               </motion.a>
 
               <motion.a
-                href="#"
+                href="https://www.youtube.com/@GarudaCareersworld"
                 className="text-light fs-4"
                 whileHover={{ scale: 1.3, color: "#38b6ff" }}
               >
