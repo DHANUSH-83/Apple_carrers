@@ -25,9 +25,9 @@ const Gallery = () => {
         <motion.h2
           className="text-center mb-4 fw-bold"
           style={{ color: "#f5821f", fontStyle: "italic", fontFamily: "Times New Roman", marginTop: "80px", fontSize: "40px" }}
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
+          // initial={{ opacity: 0, y: -20 }}
+          // animate={{ opacity: 1, y: 0 }}
+          // transition={{ duration: 0.5 }}
         >
           Explore Job Opportunities
         </motion.h2>
