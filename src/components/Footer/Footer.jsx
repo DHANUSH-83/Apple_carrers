@@ -240,7 +240,7 @@ const Footer = () => {
           transition={{ duration: 1, delay: 0.8 }}
         >
           <p className="mb-0" style={{ fontSize: "0.9rem", color: "#bbb" }}>
-            © {new Date().getFullYear()} Apple Careers. All Rights Reserved.
+            © {new Date().getFullYear()} Garuda Careers World. All Rights Reserved.
           </p>
         </motion.div>
       </Container>
